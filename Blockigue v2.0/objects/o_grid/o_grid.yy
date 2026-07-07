@@ -8,8 +8,8 @@
   "name":"o_grid",
   "overriddenProperties":[],
   "parent":{
-    "name":"Blockigue v2.0.yyp",
-    "path":"folders/Blockigue v2.0.yyp.yy",
+    "name":"Objects",
+    "path":"folders/Blockigue v2.0.yyp/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
